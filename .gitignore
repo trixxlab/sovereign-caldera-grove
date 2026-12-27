@@ -1,0 +1,14 @@
+.DS_Store
+Thumbs.db
+node_modules/
+dist/
+*.log
+*.mp4
+*.webm
+*.gif
+frames/
+frames_*/
+__pycache__/
+.venv/
+.env
+.env.*
